@@ -1203,7 +1203,7 @@
             }
           ]
         },
-        "settings": "minecraft:overworld"
+        "settings": "planet_world:cosmos"
       }
     },
     "minecraft:the_nether": {

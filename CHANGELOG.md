@@ -3,6 +3,24 @@
 All notable changes to Planet World follow this file. Format roughly follows
 [Keep a Changelog](https://keepachangelog.com/).
 
+## [3.0.0] — 2026-10-30
+
+Planet World is now a world type you pick when creating a world, instead of an
+override of the vanilla overworld generator. Worlds made by an earlier version
+keep their explored chunks, but unvisited areas now generate vanilla terrain, so
+the boundary is a visible seam; play an old save on the version that created it.
+
+- **Choose it from the world type list.** The preset lives at
+  `planet_world:cosmos` and adds itself to the normal world type list.
+- **No vanilla overrides.** The mod no longer replaces
+  `minecraft:worldgen/noise_settings/overworld.json` or the vanilla normal preset,
+  so it can be installed next to other world mods without fighting over the
+  overworld.
+- **Scoped to its own dimension type.** The worldshape only applies to worlds
+  created with this preset (`required_dimension_types`), so vanilla and other
+  worlds are left alone.
+- **Requires Isekai API 3.0.0.**
+
 ## [1.0.0] — 2026-09-05
 
 First release. The overworld becomes an infinite field of orbiting planets, each one

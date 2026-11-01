@@ -1,32 +1,97 @@
 {
-  "dimension": "minecraft:overworld",
-  "playable_range": { "min_y": -64, "max_y": 320, "distribution": "uniform" },
-  "surface_anchor": { "type": "isekai_api:world_surface" },
-  "ore_strategy": { "type": "isekai_api:column_local", "scale": "proportional" },
-  "structure_strategy": { "type": "isekai_api:identity" },
-  "mob_spawn_strategy": { "type": "isekai_api:identity" },
-  "default_structure_predicate": { "type": "isekai_api:solid_floor", "min_clearance": 0 },
-  "applies_to": { "keys": [
-    "planet_world:planet_verdant",
-    "planet_world:planet_ember",
-    "planet_world:planet_frost",
-    "planet_world:planet_stone",
-    "planet_world:planet_desert",
-    "planet_world:planet_mushroom",
-    "planet_world:planet_jungle",
-    "planet_world:planet_volcanic",
-    "planet_world:planet_crystal",
-    "planet_world:planet_dead"
-  ] },
+  "dimension": {
+    "dimension": "minecraft:overworld",
+    "required_dimension_types": [
+      "planet_world:cosmos"
+    ]
+  },
+  "playable_range": {
+    "min_y": -64,
+    "max_y": 319,
+    "distribution": "uniform"
+  },
+  "surface_anchor": {
+    "type": "isekai_api:world_surface"
+  },
+  "ore_strategy": {
+    "type": "isekai_api:column_local",
+    "scale": "proportional"
+  },
+  "structure_strategy": {
+    "type": "isekai_api:identity"
+  },
+  "mob_spawn_strategy": {
+    "type": "isekai_api:identity"
+  },
+  "default_structure_predicate": {
+    "type": "isekai_api:solid_floor",
+    "min_clearance": 0
+  },
+  "applies_to": {
+    "keys": [
+      "planet_world:planet_verdant",
+      "planet_world:planet_ember",
+      "planet_world:planet_frost",
+      "planet_world:planet_stone",
+      "planet_world:planet_desert",
+      "planet_world:planet_mushroom",
+      "planet_world:planet_jungle",
+      "planet_world:planet_volcanic",
+      "planet_world:planet_crystal",
+      "planet_world:planet_dead"
+    ]
+  },
   "additions": {
     "mob_spawns": [
-      { "category": "monster", "type": "minecraft:spider", "weight": 100, "min_count": 2, "max_count": 2 },
-      { "category": "monster", "type": "minecraft:zombie", "weight": 95, "min_count": 2, "max_count": 2 },
-      { "category": "monster", "type": "minecraft:zombie_villager", "weight": 5, "min_count": 1, "max_count": 1 },
-      { "category": "monster", "type": "minecraft:skeleton", "weight": 100, "min_count": 2, "max_count": 2 },
-      { "category": "monster", "type": "minecraft:creeper", "weight": 100, "min_count": 2, "max_count": 2 },
-      { "category": "monster", "type": "minecraft:enderman", "weight": 10, "min_count": 1, "max_count": 2 },
-      { "category": "monster", "type": "minecraft:witch", "weight": 5, "min_count": 1, "max_count": 1 }
+      {
+        "category": "monster",
+        "type": "minecraft:spider",
+        "weight": 100,
+        "min_count": 2,
+        "max_count": 2
+      },
+      {
+        "category": "monster",
+        "type": "minecraft:zombie",
+        "weight": 95,
+        "min_count": 2,
+        "max_count": 2
+      },
+      {
+        "category": "monster",
+        "type": "minecraft:zombie_villager",
+        "weight": 5,
+        "min_count": 1,
+        "max_count": 1
+      },
+      {
+        "category": "monster",
+        "type": "minecraft:skeleton",
+        "weight": 100,
+        "min_count": 2,
+        "max_count": 2
+      },
+      {
+        "category": "monster",
+        "type": "minecraft:creeper",
+        "weight": 100,
+        "min_count": 2,
+        "max_count": 2
+      },
+      {
+        "category": "monster",
+        "type": "minecraft:enderman",
+        "weight": 10,
+        "min_count": 1,
+        "max_count": 2
+      },
+      {
+        "category": "monster",
+        "type": "minecraft:witch",
+        "weight": 5,
+        "min_count": 1,
+        "max_count": 1
+      }
     ]
   },
   "atmosphere": {
@@ -43,28 +108,77 @@
   "content_overrides": {
     "block_overrides": {
       "surface_top": {
-        "planet_world:planet_verdant": { "Name": "minecraft:grass_block", "Properties": { "snowy": "false" } },
-        "planet_world:planet_ember": { "Name": "minecraft:red_sand" },
-        "planet_world:planet_frost": { "Name": "minecraft:snow_block" },
-        "planet_world:planet_stone": { "Name": "minecraft:stone" },
-        "planet_world:planet_desert": { "Name": "minecraft:sand" },
-        "planet_world:planet_mushroom": { "Name": "minecraft:mycelium" },
-        "planet_world:planet_jungle": { "Name": "minecraft:grass_block", "Properties": { "snowy": "false" } },
-        "planet_world:planet_volcanic": { "Name": "minecraft:basalt", "Properties": { "axis": "y" } },
-        "planet_world:planet_crystal": { "Name": "minecraft:calcite" },
-        "planet_world:planet_dead": { "Name": "minecraft:coarse_dirt" }
+        "planet_world:planet_verdant": {
+          "Name": "minecraft:grass_block",
+          "Properties": {
+            "snowy": "false"
+          }
+        },
+        "planet_world:planet_ember": {
+          "Name": "minecraft:red_sand"
+        },
+        "planet_world:planet_frost": {
+          "Name": "minecraft:snow_block"
+        },
+        "planet_world:planet_stone": {
+          "Name": "minecraft:stone"
+        },
+        "planet_world:planet_desert": {
+          "Name": "minecraft:sand"
+        },
+        "planet_world:planet_mushroom": {
+          "Name": "minecraft:mycelium"
+        },
+        "planet_world:planet_jungle": {
+          "Name": "minecraft:grass_block",
+          "Properties": {
+            "snowy": "false"
+          }
+        },
+        "planet_world:planet_volcanic": {
+          "Name": "minecraft:basalt",
+          "Properties": {
+            "axis": "y"
+          }
+        },
+        "planet_world:planet_crystal": {
+          "Name": "minecraft:calcite"
+        },
+        "planet_world:planet_dead": {
+          "Name": "minecraft:coarse_dirt"
+        }
       },
       "default_block": {
-        "planet_world:planet_verdant": { "Name": "minecraft:stone" },
-        "planet_world:planet_ember": { "Name": "minecraft:red_sandstone" },
-        "planet_world:planet_frost": { "Name": "minecraft:packed_ice" },
-        "planet_world:planet_stone": { "Name": "minecraft:deepslate" },
-        "planet_world:planet_desert": { "Name": "minecraft:sandstone" },
-        "planet_world:planet_mushroom": { "Name": "minecraft:stone" },
-        "planet_world:planet_jungle": { "Name": "minecraft:stone" },
-        "planet_world:planet_volcanic": { "Name": "minecraft:blackstone" },
-        "planet_world:planet_crystal": { "Name": "minecraft:amethyst_block" },
-        "planet_world:planet_dead": { "Name": "minecraft:deepslate" }
+        "planet_world:planet_verdant": {
+          "Name": "minecraft:stone"
+        },
+        "planet_world:planet_ember": {
+          "Name": "minecraft:red_sandstone"
+        },
+        "planet_world:planet_frost": {
+          "Name": "minecraft:packed_ice"
+        },
+        "planet_world:planet_stone": {
+          "Name": "minecraft:deepslate"
+        },
+        "planet_world:planet_desert": {
+          "Name": "minecraft:sandstone"
+        },
+        "planet_world:planet_mushroom": {
+          "Name": "minecraft:stone"
+        },
+        "planet_world:planet_jungle": {
+          "Name": "minecraft:stone"
+        },
+        "planet_world:planet_volcanic": {
+          "Name": "minecraft:blackstone"
+        },
+        "planet_world:planet_crystal": {
+          "Name": "minecraft:amethyst_block"
+        },
+        "planet_world:planet_dead": {
+          "Name": "minecraft:deepslate"
+        }
       }
     }
   },

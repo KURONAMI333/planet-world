@@ -27,6 +27,10 @@ sourceSets.main.resources {
 }
 
 repositories {
+    // Local publishes of an unreleased Isekai API (mavenLocal is checked first).
+    mavenLocal {
+        content { includeGroup 'com.kuronami.isekaiapi' }
+    }
     // Isekai API: raw-URL maven (GitHub 'maven' branch, no account required).
     maven { url = "https://raw.githubusercontent.com/KURONAMI333/isekai-api/maven" }
 }

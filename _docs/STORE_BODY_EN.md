@@ -23,11 +23,11 @@ Planet World swaps the overworld's terrain generator for a repeating field of pl
 
 ## Requires
 
-**Isekai API 2.1.0+** (required) — Planet World is a datapack-style worldshape built entirely on Isekai's worldgen primitives.
+**Isekai API 3.0.0 or newer, below 4.0.0** (required) — Planet World is a datapack-style worldshape built entirely on Isekai's worldgen primitives.
 
 ## Compatibility & scope
 
-Replaces the overworld's terrain generator, so it's mutually exclusive with any other mod doing the same (including other Isekai API overworld worldshapes) — only one can own the overworld.
+Planet World is a world type, not an overwrite: pick it when creating a world and the vanilla overworld generator is left alone, so it can sit next to other world mods and other Isekai world types. Several world types can be installed at once — each world uses the one you picked.
 
 Not every planet carries the same materials, and that's by design. The guarantee is that your starting planet has what you need to get going, not that every world offers everything everywhere.
 

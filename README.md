@@ -17,11 +17,11 @@ Planet World swaps the overworld's terrain generator for a repeating field of pl
 
 ## Requires
 
-**Isekai API 2.2.0 or newer, below 3.0.0** (required) — Planet World is a datapack-style worldshape built entirely on Isekai's worldgen primitives.
+**Isekai API 3.0.0 or newer, below 4.0.0** (required) — Planet World is a datapack-style worldshape built entirely on Isekai's worldgen primitives.
 
 ## Compatibility & scope
 
-Replaces the overworld's terrain generator, so it's mutually exclusive with any other mod doing the same (including other Isekai API overworld worldshapes) — only one can own the overworld.
+Pick **Planet World** from the world type list when creating a new world. It no longer overrides the vanilla overworld generator, so it can sit alongside other world mods, and several Isekai world types can be installed at once — each world uses the one you picked. Worlds made by an earlier version keep the chunks you already explored, but anything not yet generated comes out as vanilla terrain, so the boundary is a visible seam; an older save is best played on the version that created it.
 
 Not every planet carries the same materials, and that's by design. The guarantee is that your starting planet has what you need to get going, not that every world offers everything everywhere.
 
@@ -29,7 +29,7 @@ All Rights Reserved. Free to put in any modpack, on any platform, monetised or n
 
 ## Downloads and support
 
-Downloads: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/planet-world) · [GitHub Releases](https://github.com/KURONAMI333/planet-world/releases/tag/v1.0.0).
+Downloads: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/planet-world) · [GitHub Releases](https://github.com/KURONAMI333/planet-world/releases/tag/v3.0.0).
 
 For bugs and questions, comment on the [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/planet-world) or DM [@kuronami333 on X](https://x.com/kuronami333).
 
