@@ -1,36 +1,47 @@
-<!--
-Publisher metadata — do not paste into Modrinth body / CurseForge description.
-Categories: worldgen (primary) + adventure. Loaders: neoforge. Game versions: 1.21.1. Requires Isekai API 3.0.0+.
+A world type where the land is a field of floating planets in a dark void: ten kinds of planet, each with its own ground, ores and creatures, and you travel between them by bridging, building or flying.
 
-Summary (card, ≤256 chars):
-The overworld replaced by an endless, tiled field of floating planets — ten biome-worlds, each with its own ground and ores, in a starlit void. A datapack worldshape built on Isekai API.
--->
+Pick **Planet World** in the world type list when you create a world. Other worlds in the same save, and worlds created with any other type, are left as they are.
 
-**The overworld, replaced by an endless field of floating planets.** Ten biome-worlds — grassy, scorched, frozen, stony, sandy, fungal, dense jungle, volcanic, crystalline, and dead — tile out as spheres through a starlit void instead of one continuous landmass. Built on Isekai API.
+## Ten planets
 
-## What it does
+| Planet | Ground | Lives there |
+|---|---|---|
+| Verdant | grass over stone | farm animals, horses |
+| Jungle | grass over stone | farm animals, pandas, parrots |
+| Desert | sand over sandstone | rabbits, husks |
+| Frost | snow over packed ice | polar bears, rabbits, strays |
+| Stone | stone over deepslate | goats |
+| Mushroom | mycelium over stone | mooshrooms, and no monsters |
+| Ember | red sand over red sandstone | magma cubes, ghasts, zombified piglins |
+| Volcanic | basalt over blackstone | magma cubes, ghasts, zombified piglins |
+| Crystal | calcite over amethyst | endermen only |
+| Dead | coarse dirt over deepslate | husks, skeletons, witches |
 
-Planet World swaps the overworld's terrain generator for a repeating field of planet-sized spheres, each one of ten biomes with its own surface and subsurface blocks.
+The spheres sit at the same positions in every world, but which planet each one becomes, and the dips carved into its surface, depend on the seed. Most planets also carry the usual overworld monsters, and with no sky overhead they do not wait for night.
 
-## Features
+## What you find
 
-- **Ten planet biomes** — Verdant (grass over stone), Ember (red sand over red sandstone), Frost (snow over packed ice), Stone (stone over deepslate), Desert (sand over sandstone), Mushroom (mycelium over stone), Jungle (grass over stone), Volcanic (basalt over blackstone), Crystal (calcite over amethyst block), and Dead (coarse dirt over deepslate).
-- **Layout is fixed, contents aren't.** Every world tiles the same field of spheres in the same positions, but which biome lands on each sphere — and the bumps and dips carved into its surface — depends on your world seed. (Needs Isekai API 3.0.0 or newer.)
-- **The vanilla ore suite** — coal through diamond, with emerald on Crystal and Jungle planets.
-- **Ruins to find, and things that find you.** Half-buried ruined portals surface across the planets, and igloos turn up often enough to be worth the trip — they're the only villagers out here. Hostile mobs spawn on the surface; with no sky above, they don't wait for night.
-- **A safe start.** Your home planet always has wood, stone, and a water source within reach of spawn.
-- **A dark, close sky.** Sky color is black and fog closes in by 220 blocks, so the void reads as open space instead of a hazy vanilla horizon.
+- **Vanilla ores** inside the planets, coal through diamond, with emerald on crystal and jungle planets.
+- **Crashed observatories** on stone, crystal, dead and frost planets.
+- **Stone altars** on verdant, jungle, mushroom, desert, ember and volcanic planets.
+- **Ruined portals and igloos** scattered across the field.
 
-## Requires
+Your starting planet always has wood, stone and water near spawn. Other planets do not all carry the same materials, so getting everything means travelling. The sky is black and fog closes in at 220 blocks, so neighbouring planets hang in the dark.
 
-**Isekai API 3.0.0 or newer, below 4.0.0** (required) — Planet World is a datapack-style worldshape built entirely on Isekai's worldgen primitives.
+## Before you start
 
-## Compatibility & scope
+Worlds made with Planet World 1.x do not carry over. Chunks you have explored stay as they are, but unexplored chunks generate as vanilla terrain, so a visible seam appears at the edge. Play an old save on the version that created it.
 
-Planet World is a world type, not an overwrite: pick it when creating a world and the vanilla overworld generator is left alone, so it can sit next to other world mods and other Isekai world types. Several world types can be installed at once — each world uses the one you picked.
+Planet World replaces no vanilla worldgen file, so it does not fight terrain mods over the same files.
 
-Not every planet carries the same materials, and that's by design. The guarantee is that your starting planet has what you need to get going, not that every world offers everything everywhere.
+<p><a href="https://www.patreon.com/KURONAMI333?utm_source=cf&utm_medium=mod-description&utm_campaign=support&utm_content=planet-world"><img src="https://media.forgecdn.net/attachments/description/1564253/description_0b5d69f3-bf0d-4a38-8894-6883abaa65e9.png" width="250" height="100" alt="Support my mods on Patreon"></a> <a href="https://x.com/kuronami333"><img src="https://media.forgecdn.net/attachments/description/1564253/description_0ed421f9-f6e1-4334-8e1e-fac25c804fe6.png" width="250" height="100" alt="Follow @kuronami333 on X"></a> <a href="https://www.youtube.com/channel/UCoimycJCVZmxNKyX9Vr7Apg"><img src="https://media.forgecdn.net/attachments/description/1564253/description_b953be14-e0c1-4290-b5d3-5ae75107ce90.png" width="250" height="100" alt="Watch KURONAMI on YouTube"></a></p>
 
-Bugs and questions: comment on the CurseForge page, or DM @kuronami333 on X.
+<p><img src="https://media.forgecdn.net/attachments/description/1537959/description_582d8b5a-1840-40ee-b403-c361b7f74006.png" alt="Need a custom mod?" width="776" height="95"></p>
 
-All Rights Reserved. Free to put in any modpack, on any platform, monetised or not - no permission needed, no credit required. Source is published so you can read exactly what it does: https://github.com/KURONAMI333/planet-world. Built on [Isekai API](https://modrinth.com/mod/isekai-api).
+<p align="center" style="text-align: center;">Paid commissions for videos, streams and servers. Send me your idea: <a href="mailto:kuronami.mods@gmail.com">kuronami.mods@gmail.com</a></p>
+
+<p><img src="https://media.forgecdn.net/attachments/description/1537959/description_a7712950-22d2-40cb-94f6-b8edc51870b9.png" alt="" width="776" height="56"></p>
+
+All Rights Reserved. Modpack inclusion is allowed without permission or credit.
+Bugs and questions: comment on the CurseForge page, or DM [@kuronami333 on X](https://x.com/kuronami333).
+Source code: https://github.com/KURONAMI333/planet-world
