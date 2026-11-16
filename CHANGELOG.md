@@ -27,6 +27,8 @@ the boundary is a visible seam; play an old save on the version that created it.
   crystal, dead and frost planets, and a stone altar on the verdant, jungle,
   mushroom, desert, ember and volcanic ones. Both rest on the surface instead of
   being buried.
+- **The End is reachable.** Strongholds now generate under the planets, so an eye
+  of ender leads to one and its portal room holds all twelve frames.
 - **Oak trees no longer place beehives.** A beehive on the planets could stall
   world generation; the trees now use their own feature without them.
 - **Requires Isekai API 3.0.0.**
