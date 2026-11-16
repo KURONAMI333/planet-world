@@ -1,0 +1,8 @@
+{
+  "values": [
+    "planet_world:planet_stone",
+    "planet_world:planet_crystal",
+    "planet_world:planet_dead",
+    "planet_world:planet_frost"
+  ]
+}

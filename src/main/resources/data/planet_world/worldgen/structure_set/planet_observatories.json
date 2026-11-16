@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 63000003,
+    "separation": 6,
+    "spacing": 22
+  },
+  "structures": [
+    {
+      "structure": "planet_world:crashed_observatory",
+      "weight": 1
+    }
+  ]
+}
