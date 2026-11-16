@@ -28,6 +28,8 @@ The spheres sit at the same positions in every world, but which planet each one 
 
 Your starting planet always has wood, stone and water near spawn. Other planets do not all carry the same materials, so getting everything means travelling. The sky is black and fog closes in at 220 blocks, so neighbouring planets hang in the dark.
 
+Strongholds sit low in the field, around Y −60 to −35, most of them out in the void below the planets. Eyes of ender still lead to them, and the portal room is complete.
+
 ## Before you start
 
 Worlds made with Planet World 1.x do not carry over. Chunks you have explored stay as they are, but unexplored chunks generate as vanilla terrain, so a visible seam appears at the edge. Play an old save on the version that created it.
