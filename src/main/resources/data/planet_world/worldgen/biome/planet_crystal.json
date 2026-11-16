@@ -37,5 +37,14 @@
     []
   ],
   "spawn_costs": {},
-  "spawners": {}
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:enderman",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 10
+      }
+    ]
+  }
 }

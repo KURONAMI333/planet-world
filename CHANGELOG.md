@@ -19,6 +19,10 @@ the boundary is a visible seam; play an old save on the version that created it.
 - **Scoped to its own dimension type.** The worldshape only applies to worlds
   created with this preset (`required_dimension_types`), so vanilla and other
   worlds are left alone.
+- **Each planet brings its own creatures.** Monsters and animals follow the
+  planet's biome instead of one shared list: the frost planet gets strays, the
+  desert husks, the ember and volcanic planets magma cubes and ghasts, the
+  mushroom planet no monsters at all, and the crystal planet only endermen.
 - **Requires Isekai API 3.0.0.**
 
 ## [1.0.0] — 2026-09-05
