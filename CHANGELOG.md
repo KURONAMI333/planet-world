@@ -3,7 +3,7 @@
 All notable changes to Planet World follow this file. Format roughly follows
 [Keep a Changelog](https://keepachangelog.com/).
 
-## [3.0.0] — 2026-10-30
+## [3.0.0] — 2026-12-07
 
 Planet World is now a world type you pick when creating a world, instead of an
 override of the vanilla overworld generator. Worlds made by an earlier version
